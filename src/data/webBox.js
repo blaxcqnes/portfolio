@@ -6,7 +6,7 @@ const carousel = [
     id: 1,
     src: kaffa,
     className: 'activeImg',
-    url: 'https://example.com',
+    url: 'cophe.netlify.app',
   },
   {
     id: 2,
