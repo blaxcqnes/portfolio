@@ -3,30 +3,30 @@ const cyberListOne = [
     id: 1,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Prevention for Advanced Digital Attacks',
+    project: 'Automated Vulnerability Assessment',
     classDescription: 'description',
     description:
-      'Implement security techniques to detect, prevent, & mitigate advanced cyberattacks such as malware, ransomware, and unauthorized access.',
+      'Perform comprehensive vulnerability scans using OpenVAS (Greenbone) to identify security weaknesses across target systems.',
   },
 
   {
     id: 2,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Design Your Own Secure System',
+    project: 'Identify Critical Security Flaws',
     classDescription: 'description',
     description:
-      'Develop a secure computing system using authentication, access control, encryption, and regular monitoring to protect data from unauthorized access.',
+      'Detect outdated applications, misconfigured services, and known CVEs that could expose systems to potential attacks.',
   },
 
   {
     id: 3,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Prevent Outside Attacks Using VPN & Load Balancing',
+    project: 'Vulnerability Analysis & Risk Classification',
     classDescription: 'description',
     description:
-      'Provides an encrypted communication over external networks, combined with load balancing to distribute network traffic efficiently and improve system reliability.',
+      'Analyze identified vulnerabilities using CVSS scoring to evaluate their severity, potential impact, and associated security risks.',
   },
 ];
 
@@ -35,20 +35,30 @@ const cyberListTwo = [
     id: 1,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Design pfSense Firewall Network',
+    project: 'Security Remediation & Hardening',
     classDescription: 'description',
     description:
-      'Build a network security environment using pfSense as a firewall and router. The project includes configuring firewall rules, traffic monitoring, and protection against unauthorized network activity.',
+      'Document assessment findings and develop solutions to patch vulnerabilities and strengthen system security.',
   },
 
   {
     id: 2,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Make Your Secure Lab',
+    project: 'Vulnerability Reporting & Documentation',
     classDescription: 'description',
     description:
-      'Create an isolated cybersecurity laboratory for safely testing security tools, vulnerabilities,firewalls, and network configurations without affecting real-world systems.',
+      'Document vulnerabilities, their severity, and recommended mitigation in detailed reports.',
+  },
+
+  {
+    id: 3,
+    classProjectsContainer: 'projectsContainer',
+    classProject: 'project',
+    project: 'Exploitation Impact Assessment',
+    classDescription: 'description',
+    description:
+      'Evaluate potential impact of the vulnerabilities, including remote code execution, unauthorized access, and data exposure, to understand their risks to system security.',
   },
 ];
 
@@ -57,31 +67,63 @@ const cyberListThree = [
     id: 1,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Avoiding Malware Detection – 100% FUD',
+    project: 'Network Segmentation & Isolation',
     classDescription: 'description',
     description:
-      'Techniques used to improve malware detection resistance, focusing on how security systems identify suspicious files and how defensive tools can detect evasive behavior.',
+      'Design and implement isolated network segments to separate client and server environments and minimize unauthorized access.',
   },
 
   {
     id: 2,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Crypting Service',
+    project: 'Multi-Interface Firewall Configuration',
     classDescription: 'description',
     description:
-      'Develop a service that uses encryption techniques to protect sensitive files or data, ensuring confidentiality and preventing unauthorized access.',
+      'Configure pfSense with multiple network interfaces to manage traffic routing and communication between different subnets.',
   },
 
   {
     id: 3,
     classProjectsContainer: 'projectsContainer',
     classProject: 'project',
-    project: 'Steganography',
+    project: 'Firewall Rules & Access Control',
     classDescription: 'description',
     description:
-      'Develop a system that securely hides confidential information within images, audio, or other digital media and allows the data to be extracted by authorized users.',
+      'Implement firewall rules to restrict unauthorized connections while allowing legitimate, service-specific traffic.',
   },
 ];
 
-export { cyberListOne, cyberListTwo, cyberListThree };
+const cyberListFour = [
+  {
+    id: 1,
+    classProjectsContainer: 'projectsContainer',
+    classProject: 'project',
+    project: 'Least Privilege Network Access',
+    classDescription: 'description',
+    description:
+      'Enforce least privilege principles by limiting network communication to authorized devices, users, and required services.',
+  },
+
+  {
+    id: 2,
+    classProjectsContainer: 'projectsContainer',
+    classProject: 'project',
+    project: 'Network Security Testing & Validation',
+    classDescription: 'description',
+    description:
+      'Perform Nmap scans, Ping tests, and SSH connectivity checks to verify firewall enforcement and identify unauthorized network access.',
+  },
+
+  {
+    id: 3,
+    classProjectsContainer: 'projectsContainer',
+    classProject: 'project',
+    project: 'Firewall Monitoring & Traffic Auditing',
+    classDescription: 'description',
+    description:
+      'Analyze pfSense firewall logs to monitor network traffic, verify allowed and blocked connections, and assess the effectiveness of security policies.',
+  },
+];
+
+export { cyberListOne, cyberListTwo, cyberListThree, cyberListFour };

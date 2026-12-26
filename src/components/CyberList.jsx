@@ -1,5 +1,10 @@
 import { useState, useEffect, Fragment } from 'react';
-import { cyberListOne, cyberListTwo, cyberListThree } from '../data/cyberList';
+import {
+  cyberListOne,
+  cyberListTwo,
+  cyberListThree,
+  cyberListFour,
+} from '../data/cyberList';
 export default function CyberList({
   github,
   isContactFormOpen,
@@ -11,7 +16,7 @@ export default function CyberList({
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'ArrowRight') {
-        setPageNumber((prev) => (prev < 3 ? prev + 1 : prev));
+        setPageNumber((prev) => (prev < 4 ? prev + 1 : prev));
       }
       if (e.key === 'ArrowLeft') {
         setPageNumber((prev) => (prev > 1 ? prev - 1 : prev));
@@ -27,7 +32,7 @@ export default function CyberList({
   }
 
   function next() {
-    setPageNumber((prev) => (prev < 3 ? prev + 1 : prev));
+    setPageNumber((prev) => (prev < 4 ? prev + 1 : prev));
   }
 
   return (
@@ -77,7 +82,7 @@ export default function CyberList({
         {pageNumber === 1 && (
           <>
             <div className="titleAndLists">
-              <h4 className="title">Securing Systems & Networks</h4>
+              <h4 className="title">Vulnerability Assessment</h4>
 
               {cyberListOne.map((projects) => (
                 <Fragment key={projects.id}>
@@ -94,7 +99,7 @@ export default function CyberList({
                   </div>
                   <a
                     className="gitLink"
-                    href="https://example.com"
+                    href="https://github.com/blaxcqnes/openvas-metasploitable2-assessment"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -116,7 +121,7 @@ export default function CyberList({
         {pageNumber === 2 && (
           <>
             <div className="titleAndLists">
-              <h4 className="title">Securing Systems & Networks</h4>
+              <h4 className="title">Vulnerability Assessment</h4>
               {cyberListTwo.map((projects) => (
                 <Fragment key={projects.id}>
                   <div className={projects.classProjectsContainer}>
@@ -132,7 +137,7 @@ export default function CyberList({
                   </div>
                   <a
                     className="gitLink"
-                    href="https://example.com"
+                    href="https://github.com/blaxcqnes/openvas-metasploitable2-assessment"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -154,7 +159,7 @@ export default function CyberList({
         {pageNumber === 3 && (
           <>
             <div className="titleAndLists">
-              <h4 className="title">Cryptography & Steganography</h4>
+              <h4 className="title">Network Infrastructure Assessment</h4>
               {cyberListThree.map((projects) => (
                 <Fragment key={projects.id}>
                   <div className={projects.classProjectsContainer}>
@@ -170,7 +175,7 @@ export default function CyberList({
                   </div>
                   <a
                     className="gitLink"
-                    href="https://example.com"
+                    href="https://github.com/blaxcqnes/network-infrastructure-assessment"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -189,7 +194,45 @@ export default function CyberList({
           </>
         )}
 
-        {pageNumber < 3 ? (
+        {pageNumber === 4 && (
+          <>
+            <div className="titleAndLists">
+              <h4 className="title">Network Infrastructure Assessment</h4>
+              {cyberListFour.map((projects) => (
+                <Fragment key={projects.id}>
+                  <div className={projects.classProjectsContainer}>
+                    <ol>
+                      <li className={projects.classProject}>
+                        {projects.project}
+                      </li>
+                    </ol>
+
+                    <span className={projects.classDescription}>
+                      {projects.description}
+                    </span>
+                  </div>
+                  <a
+                    className="gitLink"
+                    href="https://github.com/blaxcqnes/network-infrastructure-assessment"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div className="gitImg">
+                      <img
+                        src={github}
+                        alt="GitHub"
+                        fetchPriority="high"
+                        className="gitContainer"
+                      />
+                    </div>
+                  </a>
+                </Fragment>
+              ))}
+            </div>
+          </>
+        )}
+
+        {pageNumber < 4 ? (
           <button className="next" onClick={next}>
             &gt;
           </button>
@@ -214,7 +257,7 @@ export default function CyberList({
           </button>
         )}
 
-        <p className="pageNumber">{pageNumber} / 3</p>
+        <p className="pageNumber">{pageNumber} / 4</p>
       </div>
     </main>
   );

@@ -3,13 +3,12 @@ const cyberOne = [
     id: 1,
     classCyberContainer: 'cyberContainer',
     classCyberTitle: 'cyberTitle',
-    title: 'Securing Systems & Networks',
+    title: 'Vulnerability Assessment',
     classCyberOrder: 'cyberOrder',
-    valueOne: 'Prevention for Advanced Digital attacks',
-    valueTwo: 'Design Secure own System',
-    valueThree: 'Prevent outside attacks using VPN & load balancing',
-    valueFour: 'Design PFSense Firewall network',
-    valueFive: 'Make your secure lab',
+    valueOne: 'Perform vulnerability assessments using OpenVAS',
+    valueTwo:
+      'Identify security flaws, outdated services, and analyze vulnerabilities using CVSS scoring',
+    valueThree: 'Implement solutions to strengthen security',
   },
 ];
 
@@ -18,11 +17,12 @@ const cyberTwo = [
     id: 2,
     classCyberContainer: 'cyberContainer',
     classCyberTitle: 'cyberTitle',
-    title: 'Cryptography & Stegnography',
+    title: 'Network Infrastructure',
     classCyberOrder: 'cyberOrder',
-    valueOne: 'Avoiding Malware Detections-100% FUD',
-    valueTwo: 'Cryptting service',
-    valueThree: 'Stenography',
+    valueOne: 'Implement a segmented virtual network using pfSense Firewall',
+    valueTwo: 'Firewall rules to block unauthorized access',
+    valueThree:
+      'Validate network security through Nmap scans, SSH testing, etc',
   },
 ];
 

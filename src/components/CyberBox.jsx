@@ -132,8 +132,6 @@ export default function CyberBox({
                 <li>{item.valueOne}</li>
                 <li>{item.valueTwo}</li>
                 <li>{item.valueThree}</li>
-                <li>{item.valueFour}</li>
-                <li>{item.valueFive}</li>
               </ol>
             </div>
           ))}
