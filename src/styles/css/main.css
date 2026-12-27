@@ -15362,15 +15362,23 @@ input[type=email]) {
 }
 @media (min-width: 300px) and (max-width: 314px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 1.5rem;
+    row-gap: 1.1rem;
     width: 100%;
     height: 30rem;
     padding: 1.5rem 0.8rem;
   }
 }
-@media (min-width: 314px) and (max-width: 350px) {
+@media (min-width: 314px) and (max-width: 329px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 1.7rem;
+    row-gap: 1.2rem;
+    width: 100%;
+    height: 30rem;
+    padding: 1.5rem 0.8rem;
+  }
+}
+@media (min-width: 329px) and (max-width: 350px) {
+  .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
+    row-gap: 1.4rem;
     width: 100%;
     height: 30rem;
     padding: 1.5rem 0.8rem;
@@ -15378,7 +15386,7 @@ input[type=email]) {
 }
 @media (min-width: 350px) and (max-width: 400px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 2.5rem;
+    row-gap: 1.7rem;
     width: 100%;
     height: 30rem;
     padding: 2rem 0.8rem;
@@ -15402,7 +15410,7 @@ input[type=email]) {
 }
 @media (min-width: 600px) and (max-width: 700px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 1.8rem;
+    row-gap: 1.4rem;
     width: 49%;
     padding: 2.2rem 1rem;
   }
@@ -15414,18 +15422,19 @@ input[type=email]) {
 }
 @media (min-width: 700px) and (max-width: 800px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 2.5rem;
+    row-gap: 1.8rem;
     padding: 2.2rem 1rem;
   }
 }
 @media (min-width: 800px) and (max-width: 900px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 2rem;
+    row-gap: 1.6rem;
     padding: 3rem 2rem;
   }
 }
 @media (min-width: 900px) and (max-width: 1023px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
+    row-gap: 1rem;
     padding: 3rem 2rem;
   }
 }
@@ -15434,16 +15443,23 @@ input[type=email]) {
     row-gap: 1.7rem;
   }
 }
-@media (min-width: 1023px) and (max-width: 1060px) {
+@media (min-width: 1023px) and (max-width: 1054px) {
+  .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
+    row-gap: 0.45rem;
+    width: 49.3%;
+    padding: 1rem 0.8rem;
+  }
+}
+@media (min-width: 1054px) and (max-width: 1100px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
     row-gap: 0.6rem;
     width: 49.3%;
     padding: 1rem 0.8rem;
   }
 }
-@media (min-width: 1060px) and (max-width: 1100px) {
+@media (width: 1060px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 0.8rem;
+    row-gap: 0.4rem;
     width: 49.3%;
     padding: 1rem 0.8rem;
   }
@@ -15457,7 +15473,7 @@ input[type=email]) {
 }
 @media (min-width: 1100px) and (max-width: 1107px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox {
-    row-gap: 0.5rem;
+    row-gap: 0.65rem;
     padding: 0.9rem;
   }
 }
@@ -15595,7 +15611,7 @@ input[type=email]) {
 }
 @media (min-width: 1060px) and (max-width: 1100px) {
   .mainContent .sectionTwo .projectsAndFooter .projects .cyberBox .cyberContainer {
-    row-gap: 0.4rem;
+    row-gap: 0.35rem;
   }
 }
 @media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
@@ -17240,11 +17256,6 @@ input[type=email]) {
     justify-content: unset;
   }
 }
-@media (min-width: 600px) and (max-width: 1023px) {
-  .mainContent .sectionTwo .cyberList .content .titleAndLists {
-    height: 16.25rem;
-  }
-}
 @media (min-width: 300px) and (max-width: 320px) {
   .mainContent .sectionTwo .cyberList .content .titleAndLists {
     width: 92%;
@@ -17255,15 +17266,41 @@ input[type=email]) {
     width: 90%;
   }
 }
+@media (min-width: 300px) and (max-width: 400px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists {
+    row-gap: 0.6rem;
+  }
+}
+@media (min-width: 400px) and (max-width: 500px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists {
+    row-gap: 0.5rem;
+  }
+}
+@media (min-width: 590px) and (max-width: 600px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists {
+    row-gap: 0.6rem;
+  }
+}
 @media (min-width: 600px) and (max-width: 1023px) {
   .mainContent .sectionTwo .cyberList .content .titleAndLists {
     width: 70%;
+    height: 16.25rem;
+  }
+}
+@media (width: 600px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists {
+    row-gap: 0.3rem;
   }
 }
 @media (min-width: 1023px) and (max-width: 1078px) {
   .mainContent .sectionTwo .cyberList .content .titleAndLists {
     row-gap: 0.1rem;
     width: 78%;
+  }
+}
+@media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists {
+    row-gap: 0.5rem;
   }
 }
 @media (min-width: 1078px) and (max-width: 1100px) {
@@ -17496,6 +17533,7 @@ input[type=email]) {
 .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink {
   display: flex;
   justify-content: center;
+  align-items: center;
   position: absolute;
   bottom: 0.5rem;
   left: 0.5rem;
@@ -17536,6 +17574,12 @@ input[type=email]) {
     cursor: default;
   }
 }
+@media (min-width: 1023px) and (max-width: 1100px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink {
+    width: 2rem;
+    height: 2rem;
+  }
+}
 @media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
   .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink {
     width: 2.5rem;
@@ -17544,6 +17588,18 @@ input[type=email]) {
   }
   .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink:hover {
     box-shadow: none;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1200px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink {
+    width: 2.3rem;
+    height: 2.3rem;
   }
 }
 .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink .gitImg {
@@ -17556,9 +17612,24 @@ input[type=email]) {
   width: 1.7rem;
   height: auto;
 }
+@media (min-width: 1023px) and (max-width: 1100px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink .gitImg .gitContainer {
+    width: 1.25rem;
+  }
+}
 @media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
   .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink .gitImg .gitContainer {
     width: 1.7rem;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1200px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink .gitImg .gitContainer {
+    width: 1.35rem;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .mainContent .sectionTwo .cyberList .content .titleAndLists .gitLink .gitImg .gitContainer {
+    width: 1.5rem;
   }
 }
 .mainContent .sectionTwo .cyberList .content .next {
@@ -18208,6 +18279,7 @@ input[type=email]) {
 .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink {
   display: flex;
   justify-content: center;
+  align-items: center;
   width: 2.5rem;
   height: 2.5rem;
   background-color: #1e1e1e;
@@ -18220,6 +18292,12 @@ input[type=email]) {
   background-color: #5c4f43;
   filter: brightness(140%);
 }
+@media (min-width: 1023px) and (max-width: 1100px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink {
+    width: 2rem;
+    height: 2rem;
+  }
+}
 @media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
   .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink {
     width: 2.5rem;
@@ -18229,6 +18307,18 @@ input[type=email]) {
   }
   .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink:hover {
     box-shadow: none;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1200px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink {
+    width: 2.3rem;
+    height: 2.3rem;
   }
 }
 .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink .gitImg {
@@ -18241,9 +18331,24 @@ input[type=email]) {
   width: 1.7rem;
   height: auto;
 }
+@media (min-width: 1023px) and (max-width: 1100px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink .gitImg .gitContainer {
+    width: 1.25rem;
+  }
+}
 @media (orientation: portrait) and (min-width: 1023px) and (max-width: 1100px) {
   .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink .gitImg .gitContainer {
     width: 1.7rem;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1200px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink .gitImg .gitContainer {
+    width: 1.35rem;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .mainContent .sectionTwo .webList .content .webProjectsContainer .projects .gitLink .gitImg .gitContainer {
+    width: 1.5rem;
   }
 }
 .mainContent .sectionTwo .webList .content .next {
