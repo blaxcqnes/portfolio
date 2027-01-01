@@ -12,7 +12,7 @@ const carousel = [
     id: 2,
     src: veila,
     className: 'activeImg',
-    url: 'https://example.com',
+    url: 'https://veila.netlify.app/',
   },
   {
     id: 3,
